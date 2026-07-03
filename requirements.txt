@@ -1,0 +1,12 @@
+# Simulation and Interface
+sumo
+traci
+sumolib
+
+# Deep Learning and Data Processing
+torch
+numpy
+
+# Experiment Logging and Visualization
+tensorboard
+matplotlib
